@@ -1,0 +1,3 @@
+<resources>
+    <style name="Theme.WalkieTalkie" parent="Theme.MaterialComponents.DayNight.NoActionBar" />
+</resources>
